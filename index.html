@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forritunarkeppni II</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">Forritunarkeppni II</div>
+      <div class="brand-sub">Forritunarkeppni Framhaldsskólanna</div>
+    </div>
+    <div class="status">
+      <div class="status-title" id="slide-title">Námsáætlun</div>
+      <div class="status-count" id="counter">1 / 7</div>
+    </div>
+    <div class="nav">
+      <button class="nav-btn" id="prev" aria-label="Fyrri glæra">
+        <span aria-hidden="true">&#8592;</span> Fyrri
+      </button>
+      <button class="nav-btn" id="next" aria-label="Næsta glæra">
+        Næsta <span aria-hidden="true">&#8594;</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="deck" id="deck">
+    <section class="slide active" data-title="Námsáætlun" style="--accent:#ff7a59; --accent-2:#ffd36b;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Námsáætlun</p>
+          <h1 style="--i:1">Forritunarkeppni II</h1>
+          <p class="lead" style="--i:2">
+            Undirbúningur fyrir Forritunarkeppni Framhaldsskólanna -
+            hraði, rök og keppnisskap.
+          </p>
+          <div class="highlights" style="--i:3">
+            <div class="highlight">
+              <span class="highlight-title">Áfanganúmer</span>
+              <span class="highlight-text">FORK2FT02BU</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-title">Kennari</span>
+              <span class="highlight-text">Ellert Smári Kristbergsson</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-title">Markmið</span>
+              <span class="highlight-text">Skýrar lausnir, hraði, úthald</span>
+            </div>
+          </div>
+        </div>
+        <div class="visual visual-1" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Kennarinn" style="--accent:#5bd4ff; --accent-2:#b3f0ff;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Kennarinn</p>
+          <h2 style="--i:1">Smá um mig</h2>
+          <p class="lead" style="--i:2">
+            Ég er forritunarkennari og hef kennt í Vefskólanum og FS í yfir 10 ár. Nemendur mínir hafa unnið
+            Íslandsmeistaramót í vefþróun og fengið Íslensku vefverðlaunin fyrir nemendaverkefni í fyrra. Tek við af Konna
+            sem hefur verið með keppnina og unnið (engin pressa)
+          </p>
+          <div class="quote" style="--i:3">
+            "Æfing gefur ró, og ró gefur sigur!"
+          </div>
+        </div>
+        <figure class="photo" tabindex="0">
+          <img src="assets/me.jpg" alt="Mynd af kennara">
+          <figcaption class="photo-hint">try typing 'arch' and see what happens</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Áfangalýsing" style="--accent:#5ad1a8; --accent-2:#b7f3c5;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Áfangalýsing</p>
+          <h2 style="--i:1">Markmið áfangans</h2>
+          <p class="lead" style="--i:2">
+            Áfanginn er hugsaður sem undirbúningur fyrir keppnina.
+            Við ræðum bestunaraðferðir reiknirita og æfum okkur að forrita undir pressu.
+          </p>
+          <ul class="list" style="--i:3">
+            <li>Big O notation hjálpar okkur að áætla flækjustig.</li>
+            <li>Hash maps og data structures til að finna lausnir hratt.</li>
+            <li>Keppnisdæmi úr fyrri keppnum sem krefjast útsjónarsemi.</li>
+          </ul>
+        </div>
+        <div class="visual visual-2" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Æfingakerfi" style="--accent:#7a9cff; --accent-2:#c6d5ff;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Æfingakerfi</p>
+          <h2 style="--i:1">Verkefni sem veita innblástur</h2>
+          <p class="lead" style="--i:2">
+            Við nýtum sama kerfi og notað er í keppninni sjálfri. Verkefnin hjálpa okkur að venjast kerfinu og að leysa alvöru verkefni.
+          </p>
+          <div class="cards" style="--i:3">
+            <div class="card">
+              <a href="https://iceland.kattis.com"><h3>Kattis</h3></a>
+              <p>Kerfið sem notað er í keppninni sjálfri.</p>
+            </div>
+            <div class="card">
+              <h3>Codewars</h3>
+              <p>Gott til þess að æfa lausnir og sjá hvernig aðrir hafa leyst sambærileg verkefni.</p>
+            </div>
+            <div class="card">
+              <h3>Inna eða Canvas</h3>
+              <p>Til þess að skila inn verkefnum og fá einkunnir</p>
+            </div>
+          </div>
+          <p class="micro" style="--i:3">Kattis: iceland.kattis.com</p>
+          <div class="chips" style="--i:3">
+            <span class="chip">Forritunarlæsi</span>
+            <span class="chip">Samvinna</span>
+            <span class="chip">Skapandi lausnir</span>
+          </div>
+        </div>
+        <div class="visual visual-3" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Áætlun" style="--accent:#f4b15a; --accent-2:#ffd6a1;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Áætlun</p>
+          <h2 style="--i:1">Skipulag eftir vikum</h2>
+          <p class="lead" style="--i:2">Lotuskipting, smá þema í hverri lotu</p>
+          <div class="timeline" style="--i:3">
+            <div class="timeline-item">
+              <h3>Vikur 2-3</h3>
+              <p>Kynnast Kattis og klára fyrstu verkefni.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Vika 4-6</h3>
+              <p>Big O, hash maps og dýpri lausnir.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Vika 8-11</h3>
+              <p>Codewars æfingar og rýni á mörgum leiðum.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Vika 12-15</h3>
+              <p>Æfa stíft, keppnisæfingar, fínstilling.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Vika 16</h3>
+              <p>Keppnin sjálf. Ég verð á Las Palmas en Gunnar fer með ykkur</p>
+            </div>
+          </div>
+        </div>
+        <div class="visual visual-4" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Námsmat" style="--accent:#d980fa; --accent-2:#f1c1ff;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Námsmat</p>
+          <h2 style="--i:1">Hvað skiptir máli</h2>
+          <p class="lead" style="--i:2">
+            Verkefni eru lögð fyrir í Innu og stuðla að jafnri og öruggri framvindu.
+          </p>
+          <div class="metrics" style="--i:3">
+            <div class="metric">
+              <span class="metric-title">7 vikuleg verkefni</span>
+              <span class="metric-text">10% hvert verkefni</span>
+            </div>
+            <div class="metric">
+              <span class="metric-title">Keppnin sjálf</span>
+              <span class="metric-text">30% (50% mæting / 50% frammistaða)</span>
+            </div>
+            <div class="metric">
+              <span class="metric-title">Lágmark</span>
+              <span class="metric-text">4,5 í meðaleinkunn</span>
+            </div>
+          </div>
+          <p class="micro" style="--i:3">Sjá VKL-0124 Námsmat og skráning einkunna.</p>
+        </div>
+        <div class="visual visual-5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Lokakall" style="--accent:#ff8fb0; --accent-2:#ffd1df;">
+      <div class="content layout">
+        <div class="text stagger">
+          <p class="kicker" style="--i:0">Lokakall</p>
+          <h2 style="--i:1">Keppnin bíður</h2>
+          <p class="lead" style="--i:2">
+            á er komið að því að koma sér í rútínu eftir jólin. Ein lausn á dag breytir kemur skapinu í lag!
+          </p>
+          <div class="cta" style="--i:3">
+            <span>Áfangastaður:</span>
+            <strong>Forritunarkeppni Framhaldsskólanna.</strong>
+          </div>
+        </div>
+        <div class="visual visual-7" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="progress" aria-hidden="true">
+      <span id="progress-bar"></span>
+    </div>
+    <div class="hint">Notaðu &#8592; &#8594; eða bil til að færa</div>
+  </footer>
+
+  <div class="easter-egg" id="easter-egg" role="status" aria-live="polite">
+    <img src="assets/mearch.png" alt="btw I use Arch">
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
