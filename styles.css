@@ -327,6 +327,11 @@ h1 {
   font-size: clamp(2.8rem, 5vw, 4.4rem);
 }
 
+.title-hero {
+  white-space: nowrap;
+  font-size: clamp(1.6rem, 4.8vw, 4.1rem);
+}
+
 h2 {
   font-size: clamp(2.2rem, 4vw, 3.4rem);
 }
@@ -667,6 +672,10 @@ h2 {
   .nav-btn {
     flex: 1;
     justify-content: center;
+  }
+
+  .title-hero {
+    font-size: clamp(1.4rem, 7vw, 2.2rem);
   }
 
   .visual {
